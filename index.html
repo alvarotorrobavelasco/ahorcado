@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego del Ahorcado</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Juego del Ahorcado</h1>
+        
+        <!-- Menú de selección de categoría -->
+        <div id="menu-inicio" class="menu">
+            <h2>Iniciar Nueva Partida</h2>
+            <div class="form-group">
+                <label for="categoria-select">Seleccionar Categoría:</label>
+                <select id="categoria-select" name="categoria">
+                    <option value="">-- Elija una categoría --</option>
+                    <option value="animales">Animales</option>
+                    <option value="frutas">Frutas</option>
+                    <option value="deportes">Deportes</option>
+                    <option value="paises">Países</option>
+                </select>
+            </div>
+            <button id="btn-iniciar" class="btn-primary">Comenzar Partida</button>
+        </div>
+
+        <!-- Tablero del juego -->
+        <div id="tablero-juego" class="tablero hidden">
+            <div class="panel-izquierdo">
+                <div class="ahorcado-container">
+                    <pre id="dibujo-ahorcado">   
+   +---+
+       |
+       |
+       |
+       |
+       |
+  =========
+                    </pre>
+                </div>
+                
+                <div class="info-juego">
+                    <p>Categoría: <span id="categoria-mostrar"></span></p>
+                    <p>Aciertos: <span id="contador-aciertos">0</span></p>
+                    <p>Errores: <span id="contador-errores">0</span> / 6</p>
+                    <button id="btn-reiniciar" class="btn-secondary">Reiniciar Partida</button>
+                </div>
+            </div>
+            
+            <div class="panel-derecho">
+                <h2 id="palabra-progreso">_ _ _ _ _</h2>
+                
+                <div id="teclado-virtual" class="teclado">
+                    <!-- Las letras se generarán dinámicamente -->
+                </div>
+                
+                <div class="resolver-palabra">
+                    <h3>¿Sabes la palabra?</h3>
+                    <input type="text" id="input-resolver" placeholder="Escribe la palabra completa" maxlength="50">
+                    <button id="btn-resolver" class="btn-resolver">Intentar Resolver</button>
+                </div>
+                
+                <div id="mensaje-fin" class="mensaje-final hidden">
+                    <h3 id="titulo-mensaje"></h3>
+                    <p>La palabra era: <span id="palabra-completa"></span></p>
+                    <p>Puntuación: <span id="puntuacion-obtenida"></span></p>
+                    <button id="btn-jugar-nueva" class="btn-primary">Jugar Nueva Partida</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/juego.js"></script>
+</body>
+</html>

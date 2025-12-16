@@ -1,0 +1,211 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+/* Clases utilitarias */
+.hidden {
+    display: none;
+}
+
+/* Estilo del menú de inicio */
+.menu {
+    background-color: #ecf0f1;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+select, input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 200px;
+}
+
+/* Botones */
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+.btn-secondary {
+    background-color: #95a5a6;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #7f8c8d;
+}
+
+.btn-resolver {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.btn-resolver:hover {
+    background-color: #c0392b;
+}
+
+/* Tablero del juego */
+.tablero {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.panel-izquierdo {
+    flex: 1;
+    text-align: center;
+}
+
+.panel-derecho {
+    flex: 2;
+    text-align: center;
+}
+
+.ahorcado-container {
+    margin-bottom: 20px;
+}
+
+#dibujo-ahorcado {
+    font-family: monospace;
+    font-size: 16px;
+    color: #2c3e50;
+    text-align: center;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.info-juego {
+    background-color: #ecf0f1;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.info-juego p {
+    margin: 5px 0;
+}
+
+#palabra-progreso {
+    font-size: 2.5em;
+    letter-spacing: 10px;
+    margin: 20px 0;
+    color: #2c3e50;
+}
+
+/* Teclado virtual */
+.teclado {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin: 20px 0;
+}
+
+.tecla {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 1px solid #34495e;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #7f8c8d;
+    color: white;
+}
+
+.tecla:hover:not(.desactivada) {
+    background-color: #95a5a6;
+}
+
+.tecla.desactivada {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.tecla.acertada {
+    background-color: #2ecc71;
+}
+
+.tecla.fallada {
+    background-color: #e74c3c;
+}
+
+/* Resolver palabra */
+.resolver-palabra {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #d5dbdb;
+    border-radius: 5px;
+}
+
+.resolver-palabra input {
+    width: 200px;
+    margin: 10px;
+}
+
+/* Mensaje final */
+.mensaje-final {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border: 2px solid #3498db;
+    border-radius: 5px;
+}
+
+.mensaje-final h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+#titulo-mensaje.ganador {
+    color: #27ae60;
+}
+
+#titulo-mensaje.perdedor {
+    color: #e74c3c;
+}
